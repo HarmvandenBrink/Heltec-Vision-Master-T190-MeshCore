@@ -21,6 +21,20 @@ the same as long use on real boards, so try it on one board first and report pro
 - The number in the blue circle is how many messages nobody has looked at on this screen.
 - Accents, Greek, Cyrillic and colour emoji are shown.
 
+## 3D-printed case
+
+![T190 in the printed case with an SMA antenna](t190/images/case-front.jpg)
+
+There is a case to go with it, with a hole for an SMA antenna connector and room for the USB-C plug:
+
+**[Heltec Vision Master T190 case (with SMA) on MakerWorld](https://makerworld.com/en/models/3911609-heltec-vision-master-t190-case-with-sma#profileId-4543027)**
+
+| USB-C stays reachable | The parts |
+|---|---|
+| ![USB-C side of the case](t190/images/case-usb.jpg) | ![The parts of the case](t190/images/case-parts.jpg) |
+
+These pictures are computer renders, not photos. The print files are on MakerWorld, not in this repository.
+
 ## Install
 
 You need a T190 **with LoRa** (HT-VMT190-HF or -LF). Connect the LoRa antenna before you give it power.
